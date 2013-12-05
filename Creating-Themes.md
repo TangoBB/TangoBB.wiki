@@ -1,5 +1,6 @@
 For any help, you can visit our forum [here](http://tangobb.net/node.php/v/help.6).
 Look at our GitHub repository for the experimental theme of TangoBB for a more practical approach [here](https://github.com/TangoBB/TangoBB-Origin).
+
 Themes folders are located in `/public/themes`.
 
 For every theme, there are 5 **required** files.
