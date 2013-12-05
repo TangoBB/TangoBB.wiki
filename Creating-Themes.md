@@ -43,3 +43,18 @@ Available in `forum.php`, `members.php`, `page.php`.
 Contents here.
 @endif
 ```
+# User Navigation
+User have to be logged in or it will return an error.
+Available in `forum.php, `members.php, `page.php`.
+**TangoBB 1.0.4 and newer.**
+```php
+<ul class="dropdown-menu" role="menu">
+  @foreach ($TANGO->user->userLinks() as $name => $link)
+    <li>
+      <a href="{{ $link }}">
+        {{ $name }}
+      </a>
+    </li>
+    @endforeach
+</ul>
+```
