@@ -13,7 +13,7 @@ Create a file of any name there. And the example contents are located below.
    */
   if( !$TERMINAL->commandExists('echo') ) {
   	$TERMINAL->create(
-  		'echo',//Will be converted into lowercase.
+  		'echo',//Name of the command. Will be converted into lowercase.
   		'echo %s %s',//The command MUST BE the same as the name. %s will represent arguements.
   		'run_echo'//The function that will be ran when the command is called. Will be ran as "terminal_run_echo"
   	);
