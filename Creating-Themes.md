@@ -26,3 +26,6 @@ This template file contains the structure for `members.php` in the root director
 **page.php**
 
 This template file contains the structure for all other pages in the root directory.
+
+# Checking if Facebook Authentication is enabled.
+Available in `forum.php`, `members.php`, `page.php`
