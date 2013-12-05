@@ -60,7 +60,7 @@ Available in `forum.php, `members.php`, `page.php`.
 ```
 # Private Mesages
 User have to be logged in or it will return an error.
-Available in `forum.php, `members.php`, `page.php`.
+Available in `forum.php`, `members.php`, `page.php`.
 **TangoBB 1.1.0 and newer.**
 ```php
 <ul class="dropdown-menu dropdown-messages" role="menu">
