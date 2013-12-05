@@ -45,7 +45,7 @@ Contents here.
 ```
 # User Navigation
 User have to be logged in or it will return an error.
-Available in `forum.php, `members.php, `page.php`.
+Available in `forum.php, `members.php`, `page.php`.
 **TangoBB 1.0.4 and newer.**
 ```php
 <ul class="dropdown-menu" role="menu">
@@ -57,4 +57,28 @@ Available in `forum.php, `members.php, `page.php`.
     </li>
     @endforeach
 </ul>
+```
+# Private Mesages
+User have to be logged in or it will return an error.
+Available in `forum.php, `members.php`, `page.php`.
+**TangoBB 1.1.0 and newer.**
+```php
+<ul class="dropdown-menu dropdown-messages" role="menu">
+@if (count($TANGO->user->userMessages()) > 0)
+@foreach ($TANGO->user->userMessages() as $msg)
+<li><a href="{{ $msg['view_url'] }}">
+<h4>
+{{ $msg['message_title'] }}
+<br />
+<small>By {{ $msg['message_sender'] }} at
+{{ date('F j, Y', $msg['message_time']) }}</small>
+</h4>
+</a>
+</li>
+@endforeach
+@else
+<li role="presentation" class="dropdown-header">No Messages</li>
+@endif
+<li><a href="%site_url%/conversations.php/cmd/new">New Message</a></li>
+ </ul>
 ```
