@@ -28,4 +28,9 @@ This template file contains the structure for `members.php` in the root director
 This template file contains the structure for all other pages in the root directory.
 
 # Checking if Facebook Authentication is enabled.
-Available in `forum.php`, `members.php`, `page.php`
+Available in `forum.php`, `members.php`, `page.php`.
+```php
+@if ($TANGO->data['facebook_authenticate'] == "1")
+<a href="%facebook_login_url%" class="btn btn-info btn-sm"><i class="fa fa-facebook"></i> Sign In with Facebook</a>
+@endif
+```
