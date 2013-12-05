@@ -35,3 +35,11 @@ Available in `forum.php`, `members.php`, `page.php`.
 <a href="%facebook_login_url%" class="btn btn-info btn-sm"><i class="fa fa-facebook"></i> Sign In with Facebook</a>
 @endif
 ```
+# Check if user is logged in.
+Available in `forum.php`, `members.php`, `page.php`.
+**TangoBB 1.0.4 and newer.**
+```php
+@if (!$TANGO->sess->isLogged)
+Contents here.
+@endif
+```
