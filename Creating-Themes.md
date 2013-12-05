@@ -1,0 +1,19 @@
+Themes folders are located in `/public/themes`.
+
+For every theme, there are 5 **required** files.
+* buttons.php
+* entities.php
+* forum.php
+* members.php
+* page.php
+
+**buttons.php**
+This entity file contains buttons used throughout the forum.
+**entities.php**
+This entity file contains important markups that is used throughout the forum.
+**forum.php**
+This template file contains the structure for `forum.php` in the root directory.
+**members.php**
+This template file contains the structure for `members.php` in the root directory.
+**page.php**
+This template file contains the structure for all other pages in the root directory.
