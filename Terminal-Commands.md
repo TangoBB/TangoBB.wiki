@@ -1,7 +1,9 @@
 The terminal can be located in the Administration Panel.
 ### Available Commands
 **cugroup** [username] [usergroup]
+
 **ban** [username]
+
 **unban** [username]
 
 # Creating a command.
