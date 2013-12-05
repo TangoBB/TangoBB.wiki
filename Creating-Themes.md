@@ -29,6 +29,7 @@ This template file contains the structure for all other pages in the root direct
 
 # Checking if Facebook Authentication is enabled.
 Available in `forum.php`, `members.php`, `page.php`.
+**TangoBB 1.1.0 and newer.**
 ```php
 @if ($TANGO->data['facebook_authenticate'] == "1")
 <a href="%facebook_login_url%" class="btn btn-info btn-sm"><i class="fa fa-facebook"></i> Sign In with Facebook</a>
