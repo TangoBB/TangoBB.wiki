@@ -1,4 +1,8 @@
 The terminal can be located in the Administration Panel.
+### Available Commands
+**cugroup** [username] [usergroup]
+**ban** [username]
+**unban** [username]
 
 # Creating a command.
 Commands that can be ran in the terminal are located in `/applications/terminal`.
