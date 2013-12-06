@@ -1,3 +1,5 @@
+**Available in TangoBB 1.1.0 and newer.**
+
 The terminal can be located in the Administration Panel.
 ### Available Commands
 * **cugroup** [username] [usergroup]
