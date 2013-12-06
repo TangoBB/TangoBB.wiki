@@ -1,3 +1,5 @@
+**Available in TangoBB 1.1.0 and newer.**
+
 Extensions are used throughout the forum. Including the Mod CP and Admin CP.
 
 The extensions are located in `applications/extensions/`.
