@@ -6,7 +6,8 @@ The extensions are located in `applications/extensions/`.
 To create an extension, you **have** to have these 2 files.
 * setup.php
 * manifest.php
-###setup.php
+
+### setup.php
 This file contains the data to install and uninstall your extension.
 ```php
 <?php
@@ -41,7 +42,7 @@ This file contains the data to install and uninstall your extension.
 
 ?>
 ```
-###manifest.php
+### manifest.php
 This file is called throughout the forum when your extension is installed.
 ```php
 <?php
