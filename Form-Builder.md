@@ -5,10 +5,20 @@ $FORM->build(
   $type,
   $label,
   $name,
-  $addiitonal = array()
+  $additonal = array()
 )
 ```
-Available $type
+### Available $type
 * **Text Fields** - text, password, email, hidden.
 * **Select Fields** - radio, checkbox
 * **Buttons** - submit
+
+### $additional
+```php
+$additional = array(
+  'value' => 'Value of input.',
+  'class' => 'Class of input',
+  'id' => 'ID of input',
+  'checked' => true,//For radio and checkbox.
+)
+```
