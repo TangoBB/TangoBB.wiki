@@ -2,7 +2,7 @@ PGET is a custom GET system used in TangoBB.
 
 # Usage
 ```php
-$PGET->g('parent');
+$PGET->g(string = 'parent');
 ```
 In this URL: `http://website.com/index.php/parent/child`, will return `child`
 
