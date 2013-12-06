@@ -1,0 +1,1 @@
+Extensions are used throughout the forum. Including the Mod CP and Admin CP.
