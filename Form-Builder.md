@@ -15,7 +15,7 @@ $FORM->build(
 * **Select Fields** - radio, checkbox
 * **Buttons** - submit
 
-### $additional
+### Available $additional
 ```php
 $additional = array(
   'value' => 'Value of input.',
