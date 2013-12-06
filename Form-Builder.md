@@ -1,3 +1,5 @@
+**Available in TangoBB 1.1.0 and newer.**
+
 The form builder is optional in creating forms on TangoBB.
 # Usage
 ```php
