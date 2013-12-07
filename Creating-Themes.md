@@ -42,8 +42,10 @@ Available in `forum.php`, `members.php`, `page.php`.
 Available in `forum.php`, `members.php`, `page.php`.
 **TangoBB 1.0.4 and newer.**
 ```html
-@if (!$TANGO->sess->isLogged)
-Contents here.
+@if ($TANGO->sess->isLogged)
+Contents here for users who are logged in.
+@else
+Contents here for users who are not logged in.
 @endif
 ```
 # User Navigation
