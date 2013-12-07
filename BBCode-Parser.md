@@ -4,6 +4,7 @@ Access: `$TANGO->lib_parse`
 
 # Custom BBCodes
 `$TANGO->lib_parse->addCode($find, $replace)`
+
 Example:
 ```php
 $TANGO->lib_parse->addCode(
