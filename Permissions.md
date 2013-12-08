@@ -6,7 +6,7 @@ Checks if the user has a certain permission in their usergroup.
 ```php
 $TANGO->perm->check('permission_name' = string)
 ```
-Creating Permission
+### Creating Permission
 ```php
 $TANGO->perm->create('permission_name' = string)
 ```
