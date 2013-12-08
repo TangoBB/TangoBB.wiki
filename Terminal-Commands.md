@@ -7,7 +7,7 @@ The terminal can be located in the Administration Panel.
 * **unban** [username]
 
 # Creating a command.
-Commands that can be ran in the terminal are located in `/applications/terminal`.
+Commands that can be ran in the terminal are located in `/applications/terminal` or bundle it with an [extension](https://github.com/TangoBB/TangoBB/wiki/Extensions) and include it in `manifest.php`.
 Create a file of any name there. And the example contents are located below.
 ```php
 <?php
