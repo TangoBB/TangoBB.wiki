@@ -6,6 +6,7 @@ Checks if the user has a certain permission in their usergroup.
 ```php
 $TANGO->perm->check('permission_name' = string)
 ```
+Returns `true` if user has permission and `false` if user does not have the permission.
 ### Creating Permission
 ```php
 $TANGO->perm->create('permission_name' = string)
