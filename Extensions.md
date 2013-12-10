@@ -49,7 +49,7 @@ This file is called throughout the forum when your extension is installed.
 ```php
 <?php
   //An example to make use of the template system and MySQL library.
-
+  global $TANGO;//Add this is you are using the functions within $TANGO.
   //Running MySQL stuff.
   $users  = $MYSQL->get('{prefix}users');
   $return = '<ul>';
