@@ -62,3 +62,12 @@ This file is called throughout the forum when your extension is installed.
   $TANGO->tpl->addParam('list_all_users', $return);
 ?>
 ```
+### External Files
+If you want to include the wrapper in another file for external processes (E.g. AJAX POST), the example below will enable the wrapper to be accessed in the `/extensions` directory.
+```php
+<?php
+  define('BASEPATH', 'Extension');
+  require_once('../../wrapper.php');
+?>
+```
+The `BASEPATH` must be defined as "Extension"
