@@ -15,9 +15,29 @@ To create a new page on the administration panel, the required codes are as show
 
 ?>
 ```
+
 ### Content boxes.
 The code below will generate a content box for the admin panel.
 ```php
-$ADMIN->box($header, $content, $table = "", $column = "6")
+echo $ADMIN->box($header, $content, $table = "", $column = "6")
 ```
-`$column` will be an integer from 1-12. Defaults to 6 if unspecified.
+`$column` will be an integer from 1-12. Defaults to 6 if not specified.
+
+### Alert boxes.
+The code below will generate a notice box.
+```php
+echo $ADMIN->alert($content, $type = "info")
+```
+`$type` will be a string (info, warning, success, danger). Defaults to info if not specified.
+
+### Add links to navigation.
+The code below will generate a navigation in the administration panel. This is to be used when the extension's `manifest.php`.
+```php
+$ADMIN->addNav(
+  'Navigation Category Name',
+  array(
+  'Sub-Navigation 1' => SITE_URL . '/admin/page_1.php',
+  'Sub-Navigation 2' => SITE_URL . '/admin/page_2.php'
+  )
+);
+```
