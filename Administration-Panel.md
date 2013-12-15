@@ -15,3 +15,9 @@ To create a new page on the administration panel, the required codes are as show
 
 ?>
 ```
+### Content boxes.
+The code below will generate a content box for the admin panel.
+```php
+$ADMIN->box($header, $content, $table = "", $column = "6")
+```
+`$column` will be an integer from 1-12. Defaults to 6 if unspecified.
