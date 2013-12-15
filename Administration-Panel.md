@@ -31,7 +31,7 @@ echo $ADMIN->alert($content, $type = "info")
 `$type` will be a string (info, warning, success, danger). Defaults to info if not specified.
 
 ### Add links to navigation.
-The code below will generate a navigation in the administration panel. This is to be used when the extension's `manifest.php`.
+The code below will generate a navigation in the administration panel. This is to be used in an extension's `manifest.php`.
 ```php
 $ADMIN->addNav(
   'Navigation Category Name',
