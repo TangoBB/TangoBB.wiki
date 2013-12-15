@@ -6,7 +6,7 @@ To create a new page on the administration panel, the required codes are as show
   define('BASEPATH', 'Staff');
   require_once('../applications/wrapper.php');
 
-  if( !$TANGO->perm->check('access_administration') ) { header('Location: ' . SITE_URL); }//Checks if user has permission to create a thread.
+  if( !$TANGO->perm->check('access_administration') ) { header('Location: ' . SITE_URL); }
   require_once('template/top.php');
 
   
