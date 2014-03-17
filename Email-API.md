@@ -1,0 +1,1 @@
+The email API's documentation can be found on this repository: https://github.com/jtpox/php-simple-mail
