@@ -11,5 +11,5 @@ It will return the captcha image including the input fields.
 $TANGO->captcha->verify()
 ```
 It will return a `TRUE` if the captcha is correct.
+<br />
 It will return an `exception` with an error message if the captcha is wrong.
-```
