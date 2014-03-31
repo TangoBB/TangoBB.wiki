@@ -21,7 +21,10 @@ $PGET->s($with_id = false);
 Example of results.
 
 ### $with_id is set to false.
-`example.php/example_value.16` will return `example_value.16`.
+`example.php/example_value.16` will return:
+```php
+string "example_value.16"
+```
 ### $with+id is set to true.
 `example.php/example_value.16` will return:
 ```php
