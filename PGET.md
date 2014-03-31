@@ -25,7 +25,7 @@ Example of results.
 ```php
 string "example_value.16"
 ```
-### $with+id is set to true.
+### $with_id is set to true.
 `example.php/example_value.16` will return:
 ```php
 array(
