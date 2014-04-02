@@ -1,5 +1,7 @@
 PGET is a custom GET system used in TangoBB.
 
+Incompatible with URls.
+
 # Usage
 ```php
 $PGET->g(string = 'parent');
