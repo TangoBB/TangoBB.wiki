@@ -88,3 +88,24 @@ Available in `forum.php`, `members.php`, `page.php`.
   <li><a href="%site_url%/conversations.php/cmd/new">New Message</a></li>
 </ul>
 ```
+# Private Mesages
+User have to be logged in or it will return an error.
+Available in `forum.php`, `members.php`, `page.php`.
+**TangoBB 1.3.0-A4 and newer.**
+```html
+@if (count($TANGO->user->notifications()) > 0)
+<span class="label label-success">{{ count($TANGO->user->notifications()) }}</span>
+ @endif
+ <ul class="dropdown-menu">
+  @if (empty($TANGO->user->notifications()))
+  <li role="presentation" class="disabled"><a role="menuitem" tabindex="-1" href="#">No new notifications yet.</a></li>
+  @else
+  @foreach ($TANGO->user->notifications() as $note)
+  <li><a href="{{ $note['notice_link'] }}">
+    {{ $note['notice_content'] }}
+    <small class="text-muted">{{ date('F j, Y', $note['time_received']) }}</small>
+  </a>
+</li>
+ @endforeach
+ {{ $TANGO->user->clearNotification() }}
+```
