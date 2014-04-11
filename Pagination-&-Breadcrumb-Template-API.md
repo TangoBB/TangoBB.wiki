@@ -20,4 +20,4 @@ $TANGO->tpl->addBreadcrumb($value, $link, $current = false)
 Displaying the breadcrumb.
 ```php
 $TANGO->tpl->breadcrumbs()
-```php
+```
