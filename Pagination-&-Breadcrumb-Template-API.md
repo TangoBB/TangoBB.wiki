@@ -11,7 +11,7 @@ Displaying the pagination.
 $TANGO->tpl->pagination()
 ```
 
-Breadcrumbs Template API
+# Breadcrumbs Template API
 Adding a breadcrumb.
 ```php
 $TANGO->tpl->addBreadcrumb($value, $link, $current = false)
