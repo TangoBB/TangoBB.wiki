@@ -1,4 +1,4 @@
-**Available in TangoBB 1.3.0-A1 and newer.**
+**Available in TangoBB 1.3.0 and newer.**
 
 Example Document
 ```php
