@@ -1,1 +1,1 @@
-Welcome to the TangoBB wiki! If your question(s) are not answered here, please do seek help from our [forum](http://tangobb.net/node.php/v/help.6).
+Welcome to the Iko wiki! If your question(s) are not answered here, please do seek help from our [forum](http://tangobb.net/node.php/v/help.6).
