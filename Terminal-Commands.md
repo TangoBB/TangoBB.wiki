@@ -32,7 +32,7 @@ Create a file of any name there. And the example contents are located below.
     			'success'
     		);
     	} else {
-    		throw new Exception ('Arguement is false, command not ran.');
+    		throw new Exception ('Arguement is false, command could not be ran.');
     	}
     }
 
