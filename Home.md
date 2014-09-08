@@ -1,1 +1,15 @@
 Welcome to the Iko wiki! If your question(s) are not answered here, please do seek help from our [forum](http://iko.im/node.php/help.6).
+
+This Wiki will be seperated into 4 different categories.
+
+### Admin
+Documentations related to the admin control panel.
+
+### API
+Documentations for developers to look into how to use features and functions inside of Iko.
+
+### Resource
+Documentations for developers and designers on how to extend the use of Iko.
+
+### Guide
+Guidelines in case of any errors happening on your production site and others.
