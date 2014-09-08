@@ -1,6 +1,6 @@
 Welcome to the Iko wiki! If your question(s) are not answered here, please do seek help from our [forum](http://iko.im/node.php/help.6).
 
-This Wiki will be seperated into 4 different categories.
+This Wiki will be seperated into 4 different categories for developers to easily find what they are looking for.
 
 ### Admin
 Documentations related to the admin control panel.
