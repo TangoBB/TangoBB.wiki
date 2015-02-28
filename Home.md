@@ -9,10 +9,10 @@ TangoBB has an official repository, dedicated to themes built just for TangoBB. 
 Documentations related to the admin control panel.
 
 ### API
-Documentations for developers to look into how to use features and functions inside of Iko.
+Documentations for developers to look into how to use features and functions inside of TangoBB.
 
 ### Resource
-Documentations for developers and designers on how to extend the use of Iko.
+Documentations for developers and designers on how to extend the use of TangoBB.
 
 ### Guide
 Guidelines in case of any errors happening on your production site and others.
