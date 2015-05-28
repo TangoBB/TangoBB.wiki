@@ -20,15 +20,15 @@ This entity file contains important markups that is used throughout the forum.
 
 **forum**
 
-This template file contains the structure for `forum.php` in the root directory.
+This template contains the structure for the `forum homepage` in the software.
 
 **members**
 
-This template file contains the structure for `members.php` in the root directory.
+This template contains the structure for `members page` in the software.
 
 **page**
 
-This template file contains the structure for all other pages in the root directory.
+This template contains the structure for all other pages in the software.
 
 # Checking if Facebook Authentication is enabled.
 Available in `forum`, `members`, `page`.
