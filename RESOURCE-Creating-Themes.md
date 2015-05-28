@@ -1,37 +1,37 @@
-For any help, you can visit our forum [here](http://tangobb.net/node.php/v/help.6).
-Look at our GitHub repository for the experimental theme of TangoBB for a more practical approach [here](https://github.com/TangoBB/TangoBB-Origin).
+For any help, you can visit our forum [here](http://forum.codetana.com/node.php/help.6).
+Look at our GitHub repository for the experimental theme of TangoBB for a more practical approach [here](https://github.com/Codetana/TangoBB-Themes).
 
 Themes folders are located in `/public/themes`.
 
-For every theme, there are 5 **required** files.
-* buttons.php
-* entities.php
-* forum.php
-* members.php
-* page.php
+For every theme, there are 5 **required** entity in the JSON file.
+* buttons
+* entities
+* templates: forum
+* templates: members
+* templates: page
 
-**buttons.php**
+**buttons**
 
 This entity file contains buttons used throughout the forum.
 
-**entities.php**
+**entities**
 
 This entity file contains important markups that is used throughout the forum.
 
-**forum.php**
+**forum**
 
 This template file contains the structure for `forum.php` in the root directory.
 
-**members.php**
+**members**
 
 This template file contains the structure for `members.php` in the root directory.
 
-**page.php**
+**page**
 
 This template file contains the structure for all other pages in the root directory.
 
 # Checking if Facebook Authentication is enabled.
-Available in `forum.php`, `members.php`, `page.php`.
+Available in `forum`, `members`, `page`.
 **TangoBB 1.1.0 and newer.**
 ```html
 @if ($TANGO->data['facebook_authenticate'] == "1")
@@ -39,7 +39,7 @@ Available in `forum.php`, `members.php`, `page.php`.
 @endif
 ```
 # Check if user is logged in.
-Available in `forum.php`, `members.php`, `page.php`.
+Available in `forum`, `members`, `page`.
 **TangoBB 1.0.4 and newer.**
 ```html
 @if ($TANGO->sess->isLogged)
@@ -50,7 +50,7 @@ Contents here for users who are not logged in.
 ```
 # User Navigation
 User have to be logged in or it will return an error.
-Available in `forum.php, `members.php`, `page.php`.
+Available in `forum`, `members`, `page`.
 **TangoBB 1.0.4 and newer.**
 ```html
 <ul class="dropdown-menu" role="menu">
@@ -65,7 +65,7 @@ Available in `forum.php, `members.php`, `page.php`.
 ```
 # Private Mesages
 User have to be logged in or it will return an error.
-Available in `forum.php`, `members.php`, `page.php`.
+Available in `forum`, `members`, `page`.
 **TangoBB 1.1.0 and newer.**
 ```html
 <ul class="dropdown-menu dropdown-messages" role="menu">
@@ -90,7 +90,7 @@ Available in `forum.php`, `members.php`, `page.php`.
 ```
 # Private Mesages
 User have to be logged in or it will return an error.
-Available in `forum.php`, `members.php`, `page.php`.
+Available in `forum`, `members`, `page`.
 **TangoBB 1.3.0-A4 and newer.**
 ```html
 <li class="dropdown">
